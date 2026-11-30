@@ -16,3 +16,16 @@ This repository hosts a high-performance deep learning workflow designed to dete
 ## 🚀 Project Layout
 - `app.py`: Interactive Streamlit dashboard visualizing metrics, raw inferences, and sample failures.
 - `README.md`: Project documentation and architecture details.
+
+## 🏃 How to Start the Streamlit Dashboard
+To run and preview your application locally, follow these simple commands in your terminal:
+
+1. **Install Dependencies:**
+   ```bash
+   pip install streamlit ultralytics pandas matplotlib seaborn pillow numpy
+   ```
+
+2. **Run the Dashboard:**
+   ```bash
+   streamlit run app.py
+   ```
